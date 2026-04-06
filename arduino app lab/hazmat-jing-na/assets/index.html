@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Camera Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="camera-card">
+        <div class="camera-header">
+            <span>back cam</span>
+            <span class="status">● LIVE</span>
+        </div>
+        <canvas id="videoCanvas1"></canvas>
+    </div>
+
+    <div class="camera-card">
+        <div class="camera-header">
+            <span>detect</span>
+            <span class="status">● LIVE</span>
+        </div>
+        <canvas id="videoCanvas2"></canvas>
+    </div>
+
+</div>
+
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

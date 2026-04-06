@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    background: #ffffff;
+    font-family: sans-serif;
+}
+
+/* layout */
+.dashboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    height: 100vh;
+}
+
+/* card */
+.camera-card {
+    background: #E6E6FA;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    width : auto ;
+    height: auto ;
+}
+
+/* header */
+.camera-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* status */
+.status {
+    color: #22c55e;
+}
+
+/* canvas */
+canvas {
+    width: 720px;
+    aspect-ratio: 16/9;
+    background: black;
+    border-radius: 12px;
+}
